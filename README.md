@@ -16,7 +16,7 @@
   <a href="mailto:ghaithallahbenhassine666@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <img src="https://img.shields.io/badge/Tunis%2C%20Tunisia-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Sousse%2C%20Tunisia-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
 ---
